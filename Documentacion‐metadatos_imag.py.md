@@ -7,7 +7,9 @@ Este script se encarga de manipular los metadatos de las imágenes jpeg. A su ve
 ![imagen](https://github.com/Iorsharck/PIA-pc/assets/163347745/dc99ad09-f665-4cd4-96e9-c9ad1f1e2f88)
 
 PIL.ExifTags, PIL.Image y exif.Image: Son usados para trabajar con imágenes y los metadatos de estas.
+
 os: Es usada para manejar rutas del sistema operativo.
+
 logging: Es usada para registrar eventos e información en un archivo log.
 
 ## Logging.
