@@ -1,8 +1,8 @@
-**imagen_fernet.py**
+# imagen_fernet.py
 
 Este script está diseñado para encriptar y desencriptar mensajes utilizando una imagen como clave de encriptación con el algoritmo Fernet.
 
-**Bibliotecas importadas:**
+## Bibliotecas importadas:
 
 * argparse: Utilizada para manejar argumentos en la línea de comandos.
 * base64: Utilizada para codificar y decodificar datos en formato base64.
@@ -15,7 +15,7 @@ Este script está diseñado para encriptar y desencriptar mensajes utilizando un
 
 ![image](https://github.com/Iorsharck/PIA-pc/assets/163353644/d15c2d1b-4a75-4e5b-9ff8-52248497e22c)
 
-**Descripción del Funcionamiento:**
+## Descripción del Funcionamiento:
 
 * generate_key(path_image): Función para generar una clave a partir de una imagen. Convierte la imagen a escala de grises, obtiene los datos de los píxeles en forma de bytes, genera un hash SHA-256 y asegura que la clave tenga una longitud de 32 bytes.
 
@@ -33,13 +33,13 @@ Este script está diseñado para encriptar y desencriptar mensajes utilizando un
 
 ![image](https://github.com/Iorsharck/PIA-pc/assets/163353644/c6a2915c-b96e-49b1-ba77-6283c539839b)
 
-**Uso del script:**
+## Uso del script:
 
 Para encriptar un mensaje: **python imagen_fernet.py -p imagen.jpg -me "Hola mundo" -m encriptar**
 
 Para desencriptar un mensaje: **python imagen_fernet.py -p imagen.jpg -me "xQlhn=" -m desencriptar**
 
-**Consideraciones:**
+## Consideraciones:
 
 **Reemplaza "--path" por la ruta de la imagen a utilizar.**
 
