@@ -1,5 +1,7 @@
 # Escaneopuertos.py
 
+Este script realiza un escaneo de puertos en una dirección IP especificada, identificando los puertos abiertos y registrando los resultados en un archivo de log.
+
 ## Bibliotecas importadas.
 ![imagen](https://github.com/Iorsharck/PIA-pc/assets/163347745/b4f8d998-2560-43ba-b828-6a47fbfba828)
 
