@@ -1,4 +1,4 @@
-# Webscrappy.py
+# Webscraping.py
 
 Este script realiza una extracción de imágenes desde una pagina web y obtiene los metadatos de esta. A su vez, guarda las imágenes en una carpeta y realiza un reporte con los metadatos de todas las imágenes.
 
